@@ -21,8 +21,8 @@ jobs:
         with:
           flavor: |
             retail
+            forever
             mists
-            wrath
             tbc
             vanilla
           beta: false
